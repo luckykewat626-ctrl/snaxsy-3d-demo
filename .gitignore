@@ -1,0 +1,12 @@
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Dependencies & temp files
+node_modules/
+.check.js
+.DS_Store
+Thumbs.db

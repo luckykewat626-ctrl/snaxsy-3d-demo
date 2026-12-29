@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update domain URL below once hosted on GitHub Pages / custom domain
+Sitemap: https://luckykewat626-ctrl.github.io/snaxsy-3d-demo/sitemap.xml
